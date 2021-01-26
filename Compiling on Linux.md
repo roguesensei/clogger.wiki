@@ -23,3 +23,7 @@ To build as a shared library, use the **CLOGGER_SHARED** flag:
 ```shell
 cmake -DCLOGGER_SHARED=ON ..
 ```
+To check everything is working as expected, run the unit tests with:
+```shell
+ctest -C
+```
