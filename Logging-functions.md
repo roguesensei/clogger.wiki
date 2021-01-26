@@ -3,7 +3,7 @@ Alongside the `clog_message` function is a family of functions for the standard 
 
 ![Log Level Colours](res/log_level_colours.png)
 
-Furthermore, `clog_info()` and `clog_debug()` will not log to the console by default (See Debug Mode).
+Furthermore, `clog_info()` and `clog_debug()` will not log to the console by default (See [Debug Mode](https://github.com/RogueSensei/clogger/wiki/Debug-Mode)).
 |Function|Logging Level|Debug only|
 |:-|:-|:-|
 |`clog_message`|N/A|No|
