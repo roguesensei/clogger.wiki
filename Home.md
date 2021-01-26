@@ -15,7 +15,7 @@ int main()
 {
     // Usage: Takes const char* parameters "location" and "message"
     // "location" would typically be the function it was called on
-    clog_message(__FUNCTION__, "Entry point reached");
+    clog_message(__FUNCTION__, "Greetings, universe!");
 
     return 0;
 }
@@ -27,9 +27,14 @@ Much like the good old fashioned `printf()` function, the `clog` console logging
 
 int main()
 {
+    const char* location_param = "I also support string formatting";
     int bits = 8;
-    clog_message(__FUNCTION__, "Mario looks good in %d-bit", bits);
+
+    clog_message(location_param, "Mario looks good in %i-bit", bits);
 
     return 0;
 }
 ```
+The library handles logging in the format `timestamp >> location >> message`
+
+![image](res/simple_out.png)
