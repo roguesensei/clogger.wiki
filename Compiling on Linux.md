@@ -1,4 +1,3 @@
-# Compiling on Linux
 ## Installation
 ### Ubuntu and debian-based distros
 ```shell
@@ -23,7 +22,12 @@ To build as a shared library, use the **CLOGGER_SHARED** flag:
 ```shell
 cmake -DCLOGGER_SHARED=ON ..
 ```
-To check everything is working as expected, run the unit tests with:
+To run unit tests, make sure you use the **CLOGGER_TEST** flag:
+```shell
+cmake -CLOGGER_TEST=ON ..
+cmake --build .
+```
+Then run tests with `ctest`
 ```shell
 ctest -C
 ```

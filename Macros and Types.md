@@ -1,4 +1,3 @@
-# Macros and Types
 |Macro|Value|Description|
 |:-|:-|:---|
 |`CLOGGER_FALSE`|0|`CLoggerBool` representation of `false`|

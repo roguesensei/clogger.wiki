@@ -1,4 +1,3 @@
-# Tracing functions
 You can log a function trace to make debugging easier with the `clog_trace` function.
 ```c
 clog_trace(__FUNCTION__, __FILE__, __LINE__);

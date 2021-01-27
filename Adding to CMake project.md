@@ -1,4 +1,3 @@
-# Adding to CMake project
 Assuming you have a project with a `lib` folder in your project root:
 ```shell
 git submodule add https://github.com/RogueSensei/clogger lib/clogger

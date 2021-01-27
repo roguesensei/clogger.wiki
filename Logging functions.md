@@ -1,4 +1,3 @@
-# Logging functions
 Alongside the `clog_message` function is a family of functions for the standard logging levels. These functions, in addition to the standard log message, include the log level within the log message.
 
 ![Log Level Colours](res/log_level_colours.png)
