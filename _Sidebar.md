@@ -1,2 +1,0 @@
-![CMake](https://github.com/RogueSensei/clogger/workflows/CMake/badge.svg)
-[![License](https://img.shields.io/github/license/RogueSensei/clogger.svg)](https://github.com/RogueSensei/clogger/blob/master/LICENSE)
