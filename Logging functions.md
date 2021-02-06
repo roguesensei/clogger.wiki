@@ -10,4 +10,4 @@ Furthermore, `clog_info()` and `clog_debug()` will not log to the console by def
 |`clog_debug`|DEBUG|Yes|
 |`clog_warning`|WARNING|No|
 |`clog_error`|ERROR|No|
-|`clog_fatal`|FATAL|No|
+|`clog_critical`|CRITICAL|No|

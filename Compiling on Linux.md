@@ -18,10 +18,6 @@ cd build
 cmake ..
 cmake --build .
 ```
-To build as a shared library, use the **CLOGGER_SHARED** flag:
-```shell
-cmake -DCLOGGER_SHARED=ON ..
-```
 To run unit tests, make sure you use the **CLOGGER_TEST** flag:
 ```shell
 cmake -CLOGGER_TEST=ON ..
