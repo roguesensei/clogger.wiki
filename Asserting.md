@@ -6,6 +6,8 @@ int main()
     int y = 1;
 
     clog_assert(x == y, __FUNCTION__, "x is not y; received values: x = %d y = %d", x, y);
+
+    return 0;
 }
 ```
 ![img.png](res/assert.png)
