@@ -18,12 +18,3 @@ cd build
 cmake ..
 cmake --build .
 ```
-To run unit tests, make sure you use the **CLOGGER_TEST** flag:
-```shell
-cmake -CLOGGER_TEST=ON ..
-cmake --build .
-```
-Then run tests with `ctest`
-```shell
-ctest -C
-```
