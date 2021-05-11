@@ -7,14 +7,12 @@ sudo apt install build-essential cmake
 ```
 ### Arch Linux
 ```shell
-sudo pacman -Sy
-
-sudo pacman -S gcc cmake
+sudo pacman -Sy gcc cmake make
 ```
 ## Building
 ```shell
 mkdir build
 cd build
 cmake ..
-cmake --build .
+make
 ```

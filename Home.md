@@ -1,7 +1,7 @@
 # Welcome to the clogger wiki!
-The purpose of this wiki is to outline the basic usage and the technical documentation of the `clogger` library. Please note, the library was only recently released and the documentation is still being written alongside it.
+The purpose of this wiki is to outline the setup and basic usage of the `clogger` library (Pronounced "C Logger"). Please visit [rs-clogger.readthedocs.io](https://rs-clogger.readthedocs.io/) for the detailed API refence.
 # What is it?
-`clogger` is a tiny logging library written in C with planned extensions for C++. It's designed to be small and integratable into your own projects where you can easily abstract the functions should you choose to do so. It does however come with it's own builtin functions and easy debug mode toggle, so that's fewer macros for you to write.
+`clogger` is a tiny logging library written in C which I use in my own C/C++ projects. It's designed to be small and integratable into your own projects where you can easily abstract the functions should you choose to do so. It does however come with it's own builtin functions and customizable data structure, as well as a suite of assertion functions.
 # What isn't it?
 Anything fancy. Just pure functions that do what they say on the tin.
 # How do you use it?

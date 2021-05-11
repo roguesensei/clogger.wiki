@@ -15,7 +15,10 @@ Example tree:
 Then inside your root `CMakeLists.txt` file:
 ```cmake
 # Add clogger as a subdirectory
-add_subdirectory(lib/clogger)
+add_subdirectory("lib/clogger")
+# Include clogger headers
+include_directories("lib/clogger/src/")
+include_directories("lib/clogger/include/")
 # ...
 # your build script...
 # ...
