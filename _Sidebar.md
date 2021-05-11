@@ -8,7 +8,7 @@
 2. [Logging to file](https://github.com/RogueSensei/clogger/wiki/Logging-to-file)
 3. [Asserting](https://github.com/RogueSensei/clogger/wiki/Asserting)
 ***
-[`clogger_t` Data Structure](www.google.com)
+[`clogger_t` Data Structure](https://github.com/RogueSensei/clogger/wiki/CLogger-Data-Stucture)
 ***
 **Misc**
 1. [Tracing functions](https://github.com/RogueSensei/clogger/wiki/Tracing-functions)
