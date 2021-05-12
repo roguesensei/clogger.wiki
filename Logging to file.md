@@ -1,5 +1,12 @@
+clogger also provides functions for logging to a file.
 ```c
-// Will return a clogger_bool
-clog_bool success = clog_to_file("log.txt", __FUNCTION__, "Egg zample");
+// Will return a `CLOGGER_TRUE` or `CLOGGER_FALSE`
+clog_append_to_file("log.txt", __FUNCTION__, "Egg zample");
 ```
-Currently `clog_to_file` is the only function that doesn't support string formatting.
+There is also the option of prepending to a log file and string formatting is supported.
+```c
+const char* greeting = "Hello there";
+
+clog_prepend_to_file("log.txt", NULL, "General Kenobi");
+clog_prepend_to_file("log.txt", NULL, "%s", greeting);
+```
